@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36518.9 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TodoServerApp", "TodoServerApp\TodoServerApp.csproj", "{FFE6603A-651B-4DEE-A833-1DFB8E3AFC43}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlazorApp1", "BlazorApp1\BlazorApp1.csproj", "{7A9CAAFF-D598-4931-B093-C9BD071032DA}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -11,15 +11,15 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{FFE6603A-651B-4DEE-A833-1DFB8E3AFC43}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{FFE6603A-651B-4DEE-A833-1DFB8E3AFC43}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{FFE6603A-651B-4DEE-A833-1DFB8E3AFC43}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{FFE6603A-651B-4DEE-A833-1DFB8E3AFC43}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7A9CAAFF-D598-4931-B093-C9BD071032DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A9CAAFF-D598-4931-B093-C9BD071032DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A9CAAFF-D598-4931-B093-C9BD071032DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A9CAAFF-D598-4931-B093-C9BD071032DA}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
-		SolutionGuid = {8CB299CC-9F72-4BC3-8A69-1148C4DE65BC}
+		SolutionGuid = {83AA95EB-52D6-4CB2-93F3-5F2BBCC24BF8}
 	EndGlobalSection
 EndGlobal
